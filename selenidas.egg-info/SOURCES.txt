@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+selenidas/__init__.py
+selenidas/config.py
+selenidas/driver.py
+selenidas/expect.py
+selenidas/locator.py
+selenidas/page.py
+selenidas.egg-info/PKG-INFO
+selenidas.egg-info/SOURCES.txt
+selenidas.egg-info/dependency_links.txt
+selenidas.egg-info/top_level.txt
+selenidas/utils/__init__.py
+selenidas/utils/logger.py
+selenidas/utils/wait.py
+tests/test_example_e2e.py

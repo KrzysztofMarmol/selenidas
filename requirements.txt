@@ -1,0 +1,9 @@
+selenium>=4.21.0,<5
+pytest>=8.2.0,<9
+pytest-xdist>=3.5.0,<4
+webdriver-manager>=4.0.0,<5
+pydantic>=2.6.0,<3
+python-dotenv>=1.0.0,<2
+loguru>=0.7.0,<1
+
+
