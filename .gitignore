@@ -31,3 +31,19 @@ artifacts/
 # Logs
 *.log
 
+# Python packaging/build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Type checkers
+.mypy_cache/
+.pytype/
+
+# Coverage
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
