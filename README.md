@@ -1,28 +1,28 @@
 # Selenidas
 
-Minimalny framework testów e2e w Pythonie z Selenium + Pytest, inspirowany ergonomią Playwright.
+A minimal end-to-end testing framework in Python using Selenium + Pytest, inspired by Playwright ergonomics.
 
-## Szybki start
+## Quick start
 
-1. Utwórz i aktywuj wirtualne środowisko (opcjonalnie):
+1. Create and activate a virtual environment (optional):
    - python -m venv .venv
    - source .venv/bin/activate
-2. Zainstaluj zależności:
+2. Install dependencies:
    - pip install -r requirements.txt
-3. Zainstaluj pakiet w trybie edytowalnym:
+3. Install the package in editable mode:
    - pip install -e .
-4. Uruchom test przykładowy (domyślnie pomijany):
+4. Run the example test (skipped by default):
    - RUN_E2E=1 pytest -q
 
-## Struktura
+## Structure
 
-- `selenidas/` – kod frameworka
-- `tests/` – testy przykładowe
-- `artifacts/` – artefakty (np. zrzuty ekranu)
-- `pytest.ini` – konfiguracja Pytest
+- `selenidas/` – framework code
+- `tests/` – example tests
+- `artifacts/` – artifacts (e.g., screenshots)
+- `pytest.ini` – Pytest configuration
 
-## Konfiguracja (ENV)
+## Configuration (ENV)
 
-Zmienne opisane w `ENV_VARS.md`. Kopię `.env` możesz przygotować ręcznie (plik .env.example jest zablokowany w tym workspace).
+Variables are described in `ENV_VARS.md`. You can prepare a `.env` file manually (the `.env.example` file is blocked in this workspace).
 
 
